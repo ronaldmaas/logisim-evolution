@@ -66,6 +66,7 @@ public class TtlLibrary extends Library {
       new FactoryDescription(Ttl74107.class, S.getter("TTL74107"), "ttl.gif"),
       new FactoryDescription(Ttl74123.class, S.getter("TTL74123"), "ttl.gif"),
       new FactoryDescription(Ttl74125.class, S.getter("TTL74125"), "ttl.gif"),
+      new FactoryDescription(Ttl74126.class, S.getter("TTL74126"), "ttl.gif"),
       new FactoryDescription(Ttl74132.class, S.getter("TTL74132"), "ttl.gif"),
       new FactoryDescription(Ttl74138.class, S.getter("TTL74138"), "ttl.gif"),
       new FactoryDescription(Ttl74139.class, S.getter("TTL74139"), "ttl.gif"),
